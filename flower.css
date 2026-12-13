@@ -1,4 +1,3 @@
-.hero,
 .flowers,
 .wedding,
 .about,
@@ -6,29 +5,64 @@
     min-height: 100vh;
     width: 100%;
 }
+/* HOME PAGE BACKGROUND IMAGE */
 
+.hero {
+    width: 100%;
+    height: 500px;
+
+    background-image: url("background.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: #850033;
+    box-sizing: border-box;
+}
+
+/* HOME CONTENT */
+
+.hero-content {
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+ 
 header {
     background-color: #FFF8F0;
     color: #850033;
+
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin: 20px 35px;
-    padding: 15px 25px;
 
-    border-top: 5px solid #850033;
-    border-left: 5px solid #850033;
-    border-right: 5px solid #850033;
-    border-bottom: 5px solid #850033;
+    width: calc(100% - 40px);
+    margin: 20px auto;
+    padding: 20px 25px;
 
+    border: 5px solid #850033;
     border-radius: 12px;
-    background-color: #FFF8F0;
+
+    box-sizing: border-box;
 }
 
 header h2 {
-    color: #850033;
+    color:#850033;
 }
-
 
 nav {
     display: flex;
@@ -38,41 +72,35 @@ nav {
 nav a {
     background-color: #850033;
     color: #FFF8F0;
-
     text-decoration: none;
     padding: 10px 16px;
     border-radius: 6px;
-
     font-size: 14px;
 }
 
 nav a:hover {
     background-color: #D4AF72;
-    color: #850033;
+    color:#FFF8F0;
 }
 
 header button {
     background-color: #850033;
-    color: #FFF8F0;
+    color: #FFF1E6;
     padding: 12px 22px;
     border: none;
     border-radius: 5px;
 }
 
-
 /* HERO SECTION */
 
 .hero {
-    height: 500px;
-
-    background-color: #850033;
-
+    min-height: 500px;
+    background-color: #FFF8F0;
     display: flex;
     justify-content: center;
     align-items: center;
-
     text-align: center;
-    color: #FFF8F0;
+    color: #850033;
 }
 
 .hero-content {
@@ -91,26 +119,15 @@ header button {
 }
 
 .hero button {
-    background-color: #D4AF72;
-    color: #850033;
+    background-color: #850033;
+    color: #FFF8F0;
     font-weight: bold;
 }
 
-.hero {
-    height: 500px;
-    background-color: #850033;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
-
-    text-align: center;
-    color: #FFF8F0;
-}
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background-color: #850033;
+    background-color: #FFF8F0;
 }
 
 /* PRODUCTS PAGE */
@@ -118,25 +135,18 @@ body {
 
 
 
-.products {
-    min-height: 100vh;
-    background-image: url("background.png");
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    color: #850033;
-    padding: 50px 30px;
-    text-align: center;
-}
+
 
 .products h2 {
     font-size: 45px;
     margin-bottom: 10px;
+    text-align: center;
 }
 
 .products p {
     font-size: 20px;
     margin-bottom: 40px;
+    text-align: center;
 }
 
 .product-container {
@@ -188,6 +198,14 @@ body {
     border: none;
     border-radius: 7px;
     cursor: pointer;
+}
+/* OUR PRODUCTS PAGE */
+
+.products {
+    min-height: 100vh;
+    width: 100%;
+    padding: 50px 30px;
+    box-sizing: border-box;
 }
 /* CUSTOM ORDER PAGE */
 
@@ -267,6 +285,8 @@ body {
 }
 
 /* DREAM GARLAND PAGE */
+
+
 
 .dream-garland {
     min-height: 100vh;
@@ -725,18 +745,12 @@ body {
 
 /* ORDER CONFIRMATION PAGE */
 
-.confirmation {
-    min-height: 100vh;
-    padding: 45px 30px;
-    background-color: #FFF1E6;
-    color: #850033;
-    text-align: center;
-    box-sizing: border-box;
-}
+
 
 .confirmation h2 {
     font-size: 36px;
     margin-bottom: 15px;
+    text-align: center;
 }
 
 .confirmation > h3 {
@@ -881,4 +895,73 @@ body {
     .thankyou-box h1 {
         font-size: 27px;
     }
+}
+
+/* THANK YOU PAGE */
+
+
+.thankyou-box {
+    width: 100%;
+    max-width: 650px;
+    padding: 45px 30px;
+
+    background-color: rgba(255, 248, 240, 0.85);
+    border: 3px solid #850033;
+    border-radius: 20px;
+
+    box-shadow: 0 5px 20px rgba(133, 0, 51, 0.15);
+    box-sizing: border-box;
+}
+
+.thankyou-box h1 {
+    font-size: 35px;
+    margin: 15px 0;
+    color: #850033;
+}
+
+.thankyou-box h2 {
+    font-size: 24px;
+    color: #850033;
+}
+
+.thankyou-box h3 {
+    font-size: 22px;
+    margin: 25px 0;
+    color: #850033;
+}
+
+.thankyou-box p {
+    font-size: 17px;
+    line-height: 1.7;
+    color: #60434B;
+}
+
+.home-btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 13px 28px;
+
+    background-color: #850033;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.home-btn:hover {
+    background-color: #D4AF72;
+    color: #850033;
+}
+
+@media (max-width: 768px) {
+    .thankyou-box {
+        padding: 30px 18px;
+    }
+
+    .thankyou-box h1 {
+        font-size: 27px;
+    }
+}
+html {
+    scroll-behavior: smooth;
 }
